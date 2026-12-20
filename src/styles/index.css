@@ -580,3 +580,42 @@ width: 90%; aspect-ratio: 16 / 9;
   margin-bottom: 0;
   transform: translateY(0);
 }
+
+/* ---------- Certificates ---------- */
+.cert-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 14px 24px; border-radius: 14px;
+  border: 1px solid #8b5cf6; color: #fff; font-weight: 600;
+  background: linear-gradient(135deg, rgba(139,92,246,.35), rgba(99,102,241,.15));
+  transition: transform .2s, box-shadow .2s;
+}
+.cert-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(139,92,246,.4); }
+
+.certs { min-height: 100vh; padding-top: 40px; background: #080713; }
+.certs__back { display: inline-flex; align-items: center; gap: 8px; color: #c4b5fd; margin-bottom: 32px; }
+.certs__filters { margin: 24px 0 32px; }
+.certs__filter {
+  background: transparent; border: none; color: inherit; font: inherit; cursor: pointer;
+}
+.certs__filter.is-active { color: #a78bfa; font-weight: 600; }
+.certs__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.certs__card { text-align: left; color: inherit; font: inherit; transition: transform .2s, border-color .2s; }
+.certs__card:hover { transform: translateY(-4px); border-color: #8b5cf6; }
+.certs__img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 10px; margin-bottom: 14px; }
+.certs__placeholder {
+  display: grid; place-items: center; aspect-ratio: 4/3; margin-bottom: 14px;
+  border-radius: 10px; color: #a78bfa; background: rgba(139,92,246,.12);
+}
+.certs__modal {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center;
+  background: rgba(0,0,0,.85); padding: 24px;
+}
+.certs__modal img { max-width: 100%; max-height: 90vh; border-radius: 12px; }
+.certs__close { position: absolute; top: 20px; right: 20px; background: none; border: none; color: #fff; cursor: pointer; }
+
+.skills-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap; margin-bottom: 8px;
+}
+.skills-head .card__tag { margin-bottom: 0; }
+.cert-btn--sm { padding: 8px 14px; font-size: 13px; border-radius: 10px; }

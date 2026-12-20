@@ -1,4 +1,5 @@
-import { Award, GraduationCap } from 'lucide-react'
+import { Award, GraduationCap, Trophy } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import Reveal from './Reveal.jsx'
 import { education, experience, skills } from '../data/portfolio.js'
 
@@ -47,7 +48,13 @@ export default function ExperienceSkills() {
 
           <div id="skills" className="exp__right">
             <Reveal className="card glass">
-              <span className="card__tag">Technical Skills</span>
+              <div className="skills-head">
+                <span className="card__tag">Technical Skills</span>
+                <Link to="/certificates" className="cert-btn cert-btn--sm">
+                  <Trophy size={14} />
+                  View Achievements &amp; Certificates
+                </Link>
+              </div>
               {skills.map((s) => (
                 <div key={s.group} className="skillgroup">
                   <h4 className="mini">{s.group}</h4>

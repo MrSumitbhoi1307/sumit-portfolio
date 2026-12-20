@@ -1,5 +1,5 @@
-
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import { Routes, Route, useLocation } from "react-router-dom";
 
 import Navbar from "./components/Navbar.jsx";
 import Hero from "./components/Hero.jsx";
@@ -9,22 +9,20 @@ import ExperienceSkills from "./components/ExperienceSkills.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 import LoadingScreen from "./components/LoadingScreen.jsx";
+import Certificates from "./pages/Certificates.jsx";
 
-export default function App() {
-  const [isLoading, setIsLoading] = useState(true);
-  
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
 
-  const finishLoading = useCallback(() => {
-    setIsLoading(false);
-  }, []);
-
+function Home() {
   return (
     <>
-      {isLoading && (
-  <LoadingScreen onComplete={finishLoading} />
-)}
       <Navbar />
-
       <main>
         <Hero />
         <About />
@@ -32,8 +30,26 @@ export default function App() {
         <ExperienceSkills />
         <Contact />
       </main>
-
       <Footer />
+    </>
+  );
+}
+
+export default function App() {
+  const [isLoading, setIsLoading] = useState(true);
+
+  const finishLoading = useCallback(() => {
+    setIsLoading(false);
+  }, []);
+
+  return (
+    <>
+      {isLoading && <LoadingScreen onComplete={finishLoading} />}
+      <ScrollToTop />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/certificates" element={<Certificates />} />
+      </Routes>
     </>
   );
 }
