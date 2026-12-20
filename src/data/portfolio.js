@@ -40,13 +40,11 @@ export const projects = [
     title: 'DevFlow AI',
     accent: 'MERN',
     description:
-      'AI-powered developer workflow platform for managing projects and tasks, tracking progress, and using intelligent AI assistance to improve productivity.',
+      'Full-stack AI-powered developer workflow platform for project and issue tracking, featuring JWT authentication, role-based access, and Gemini AI integration for code reviews and bug analysis.',
     features: [
-      'AI-powered developer assistance',
-      'Project, task management and Task assignment ',
-      'Dashboard with progress analytics',
-      'AI-powered code review and issue tracking',
-      'Developer productivity and collaboration tools',
+      'AI code review, bug analysis, and automatic task generation using Gemini API',
+      'Project and issue tracking with JWT authentication and role-based access ',
+      'Interactive dashboard with real-time progress analytics',
     ],
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'Tailwind CSS'],
     role: 'Full Stack Developer',
@@ -100,13 +98,12 @@ export const projects = [
     title: 'Shiv Samarth Grocery',
     accent: 'MERN',
     description:
-      'A complete grocery platform with product catalog, cart, orders, coupon system and an admin panel.',
+      'An AI-powered grocery platform featuring smart search, a multilingual voice chatbot, shopping cart, order tracking, and an admin dashboard with AI insights for inventory and review summaries.',
     features: [
-      'Product listing & search',
-      'Cart & orders',
-      'Coupon system',
-      'Admin dashboard',
-      'Branch & wishlist management',
+      'AI smart search & multilingual voice chatbot',
+      'Cart, order tracking, coupon system & wishlist',
+      'Admin dashboard with AI insights (inventory, users, orders & review summaries)',
+      'Branch management & product catalo',
     ],
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'Tailwind CSS'],
     role: 'Full Stack Developer',
@@ -120,7 +117,7 @@ export const projects = [
 export const experience = {
   title: 'MERN Stack Intern',
   company: 'Sumago Infotech, Pune',
-  period: 'Feb 2026 · 6 Months',
+  period: 'Feb 2026 – Aug 2026 (6 Months)',
   points: [
     'Completed a 6-month full-stack MERN internship.',
     'Worked on Node.js, Express.js and Postman REST API testing.',
@@ -138,10 +135,10 @@ export const education = {
 }
 
 export const skills = [
-  { group: 'Languages', items: ['C', 'C++', 'Java', 'JavaScript'] },
+  { group: 'Languages', items: ['C', 'C++', 'Java', 'JavaScript', 'SQL'] },
   { group: 'Frontend', items: ['React.js', 'Redux', 'Tailwind CSS', 'HTML5', 'CSS3', ] },
   { group: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'JWT'] },
-  { group: 'Database', items: ['MongoDB', 'Mongoose'] },
-  { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Postman'] },
-  { group: 'Other Skills', items: ['MS Excel', 'MS Office', 'Canva', 'Documentation'] },
+  { group: 'Database', items: ['MongoDB', 'Mongoose', 'MySQL'] },
+  { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Postman', 'Cloudinary'] },
+  { group: 'Other Skills', items: ['Google Gemini API','MS Excel', 'MS Office', 'Canva', 'Documentation'] },
 ]
